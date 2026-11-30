@@ -1,0 +1,29 @@
+PORTAL ESCOLAR - VERSÃO AMPLIADA
+
+REQUISITOS
+- XAMPP com Apache, MySQL e PHP 8+.
+- PDO MySQL habilitado.
+
+INSTALAÇÃO
+1. Extraia a pasta portal_escolar_completo para C:\xampp\htdocs\
+2. Inicie Apache e MySQL no XAMPP.
+3. Abra http://localhost/phpmyadmin/
+4. Importe banco_escola.sql.
+5. Confira usuário/senha do MySQL em conexao.php.
+6. Acesse http://localhost/portal_escolar_completo/
+
+RECURSOS
+- Painel inicial com indicadores.
+- Cadastro, edição, pesquisa e perfil individual de alunos.
+- Situação acadêmica: cursando, em recuperação, aprovado ou reprovado.
+- Histórico por aluno com faltas, ocorrências, suspensões, elogios e observações.
+- Cadastro de cursos por categoria, dia e horário; inscrição de alunos e controle de vagas.
+- Resumo de alunos por turma.
+- Alternância entre tema claro e escuro com cores escolares azul-marinho, azul e dourado.
+- Proteção CSRF nos formulários e consultas preparadas com PDO.
+
+IMPORTANTE
+Se você já possui um banco escola anterior, faça backup e importe o novo banco_escola.sql.
+O script cria as novas tabelas, mas não apaga as tabelas existentes. A coluna situacao_ano será criada apenas se a tabela alunos ainda não existir; para atualizar uma instalação antiga, execute no phpMyAdmin:
+ALTER TABLE alunos ADD COLUMN situacao_ano ENUM('cursando','recuperacao','aprovado','reprovado') NOT NULL DEFAULT 'cursando', ADD COLUMN observacoes TEXT NULL, ADD COLUMN criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP;
+Depois execute no SQL as criações das tabelas historico_aluno, cursos e inscricoes_cursos presentes no banco_escola.sql.

@@ -1,0 +1,8 @@
+<?php
+require 'conexao.php'; require 'funcoes.php'; $erro='';$turmas=listarTurmas($pdo);
+if($_SERVER['REQUEST_METHOD']==='POST'){validarToken();$nome=trim($_POST['nome']??'');$email=trim($_POST['email']??'');$tid=(int)($_POST['turma_id']??0);
+if($nome===''||mb_strlen($nome)>100)$erro='Informe um nome válido (até 100 caracteres).';
+elseif(!filter_var($email,FILTER_VALIDATE_EMAIL))$erro='Informe um e-mail válido.';
+elseif(!turmaCadastrada($pdo,$tid))$erro='Selecione uma turma válida.';
+else{try{$s=$pdo->prepare("INSERT INTO alunos(nome,email,turma_id,situacao_ano) VALUES(?,?,?,'cursando')");$s->execute([$nome,$email,$tid]);header('Location: listar.php?mensagem='.urlencode('Aluno cadastrado com sucesso.'));exit;}catch(PDOException $e){$erro='Não foi possível cadastrar. Verifique se o e-mail já existe.';}}}
+topo('Cadastrar aluno','alunos'); ?><div class="page-head"><div><h1>Cadastrar aluno</h1><p>Preencha os dados para incluir um estudante.</p></div></div><section class="card formulario"><?php if($erro): ?><p class="erro"><?=h($erro)?></p><?php endif; ?><form method="post"><input type="hidden" name="csrf_token" value="<?=h($_SESSION['csrf_token'])?>"><label>Nome completo<input name="nome" maxlength="100" required></label><label>E-mail<input type="email" name="email" maxlength="150" required></label><label>Turma<select name="turma_id" required><option value="">Selecione</option><?php foreach($turmas as $t): ?><option value="<?=$t['id']?>"><?=h($t['nome'])?></option><?php endforeach; ?></select></label><button>Salvar aluno</button> <a class="botao botao-secundario" href="listar.php">Cancelar</a></form></section><?php rodape(); ?>
