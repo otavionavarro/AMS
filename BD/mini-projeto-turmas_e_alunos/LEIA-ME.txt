@@ -11,9 +11,15 @@ INSTALACAO
 4. Importe o arquivo banco_escola.sql.
 5. Acesse http://localhost/projeto_escola_modificado/
 
+APRESENTACAO
+- Os arquivos PHP mantiveram seus nomes.
+- O arquivo style.css concentra as cores e o visual do portal escolar.
+- O visual usa tons de azul, fundo claro, cartões e tabelas organizadas.
+- Para manter o estilo, deixe style.css na mesma pasta dos arquivos PHP.
+
 BANCO DE DADOS
-- turmas: tabela principal com id e nome.
-- alunos: tabela principal com id, nome, email e turma_id.
+- turmas: tabela com id e nome.
+- alunos: tabela com id, nome, email e turma_id.
 - alunos.turma_id e uma chave estrangeira que referencia turmas.id.
 - fontes: guarda titulo, URL e finalidade das documentacoes consultadas.
 
