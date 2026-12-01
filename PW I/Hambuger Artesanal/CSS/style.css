@@ -1,0 +1,577 @@
+
+/* =================================
+   SABOR DO RANCH - ESTILO GERAL
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Roboto:wght@400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --marrom-escuro: #28150d;
+    --marrom: #4b2818;
+    --marrom-medio: #704126;
+    --caramelo: #bd793b;
+    --dourado: #e6ae60;
+    --creme: #f5e6c9;
+    --bege: #ead3ad;
+    --branco: #fffaf1;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--creme);
+    color: var(--marrom-escuro);
+    line-height: 1.6;
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+.topo {
+    background: linear-gradient(90deg, #24120b, #58321d, #24120b);
+    min-height: 85px;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 4px solid var(--caramelo);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--dourado);
+    font-family: 'Rye', serif;
+    font-size: 28px;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    list-style: none;
+}
+
+.menu a {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--dourado);
+}
+
+.botao {
+    background: var(--caramelo);
+    color: #fff !important;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.botao:hover {
+    background: var(--dourado);
+    color: var(--marrom-escuro) !important;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   BANNER PRINCIPAL
+================================= */
+
+.hero {
+    min-height: 570px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    background:
+        linear-gradient(rgba(35, 17, 8, 0.83),
+        rgba(35, 17, 8, 0.83)),
+        url("../image/fundo_rancho_cavalo.png");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-family: 'Rye', serif;
+    font-size: clamp(32px, 5vw, 55px);
+    color: var(--dourado);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: var(--branco);
+}
+
+.hero-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.botao-claro {
+    background: var(--dourado);
+    color: var(--marrom-escuro) !important;
+}
+
+/* FIGURAS DO BANNER */
+
+.estrutura-banner {
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    gap: 15px;
+}
+
+.tile {
+    width: 100px;
+    height: 100px;
+    background: rgba(230, 174, 96, 0.2);
+    border: 2px solid var(--dourado);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    transition: 0.3s;
+}
+
+.tile:hover {
+    transform: scale(1.1) rotate(5deg);
+    background: var(--caramelo);
+}
+
+/* =================================
+   SEÇÕES
+================================= */
+
+.secao {
+    padding: 75px 7%;
+}
+
+.secao h2 {
+    font-family: 'Rye', serif;
+    text-align: center;
+    color: var(--marrom);
+    font-size: clamp(25px, 3vw, 36px);
+    margin-bottom: 45px;
+}
+
+.secao-escura {
+    background: linear-gradient(135deg, #321b10, #4b2818);
+    color: var(--branco);
+}
+
+.secao-escura h2 {
+    color: var(--dourado);
+}
+
+/* =================================
+   SOBRE O RANCH
+================================= */
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.destaque {
+    background: var(--branco);
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid var(--caramelo);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.destaque:hover {
+    transform: translateY(-5px);
+}
+
+.destaque h3 {
+    font-family: 'Rye', serif;
+    color: var(--marrom);
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.destaque p {
+    color: #634532;
+    line-height: 1.7;
+}
+
+/* =================================
+   CARDÁPIO E PRODUTOS
+================================= */
+
+.cardapio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.prato {
+    background: var(--branco);
+    color: var(--marrom-escuro);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.prato:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.35);
+}
+
+.prato-foto {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    background: linear-gradient(135deg, #8b522c, #d69a52);
+}
+
+.cor-1 { background: linear-gradient(135deg, #6b3219, #bc7139); }
+.cor-2 { background: linear-gradient(135deg, #3b2115, #a45c30); }
+.cor-3 { background: linear-gradient(135deg, #8b4922, #d9a05a); }
+.cor-4 { background: linear-gradient(135deg, #4b2818, #b77a3e); }
+.cor-5 { background: linear-gradient(135deg, #704126, #d7a45f); }
+.cor-6 { background: linear-gradient(135deg, #a65e25, #e7b15d); }
+.cor-7 { background: linear-gradient(135deg, #6d351c, #c98a45); }
+.cor-8 { background: linear-gradient(135deg, #a15c26, #e5b46e); }
+.cor-9 { background: linear-gradient(135deg, #492315, #a64f24); }
+.cor-10 { background: linear-gradient(135deg, #633019, #d39b50); }
+.cor-11 { background: linear-gradient(135deg, #8d4c28, #e3b66d); }
+
+.prato-corpo {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.prato-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.prato-linha h3 {
+    font-family: 'Rye', serif;
+    font-size: 19px;
+    color: var(--marrom);
+}
+
+.preco {
+    background: var(--marrom);
+    color: var(--dourado);
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.prato-corpo p {
+    font-size: 14px;
+    color: #624832;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.prato-corpo ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.prato-corpo li {
+    font-size: 14px;
+    color: #624832;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* FOTOS DOS PRODUTOS */
+
+.prato-corpo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: auto;
+    transition: 0.4s;
+}
+
+.prato:hover img {
+    transform: scale(1.02);
+}
+
+/* =================================
+   COMBOS E BRINDES
+================================= */
+
+#combos .prato,
+#brindes .prato {
+    border: 2px solid var(--dourado);
+}
+
+#brindes ul {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 45px;
+    background: var(--branco);
+    color: var(--marrom);
+    border-radius: 12px;
+    line-height: 2;
+}
+
+/* =================================
+   PORÇÕES
+================================= */
+
+#porcoes .prato {
+    border-bottom: 5px solid var(--caramelo);
+}
+
+/* =================================
+   SOBREMESAS
+================================= */
+
+#sobremesas .prato {
+    border: 2px solid #d6a15c;
+}
+
+#sobremesas .prato-foto {
+    background: linear-gradient(135deg, #6a301d, #c78b4b);
+}
+
+#sobremesas .prato-corpo h3 {
+    color: #69391e;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 900px) {
+
+    .topo {
+        flex-direction: column;
+        position: relative;
+    }
+
+    .menu {
+        gap: 14px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-acoes {
+        justify-content: center;
+    }
+
+    .estrutura-banner {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .topo {
+        padding: 18px 12px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .estrutura-banner {
+        grid-template-columns: repeat(2, 75px);
+    }
+
+    .tile {
+        width: 75px;
+        height: 75px;
+        font-size: 35px;
+    }
+
+    .secao {
+        padding: 50px 18px;
+    }
+
+    .secao h2 {
+        font-size: 25px;
+    }
+
+    .cardapio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .prato-linha {
+        flex-direction: column;
+    }
+
+    .preco {
+        font-size: 13px;
+    }
+
+    .prato-corpo img {
+        height: 210px;
+    }
+}
+
+
+/* FOOTER */
+.rodape {
+    background: #21160f;
+    color: #fff;
+    padding: 50px 8% 20px;
+}
+
+.rodape-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.rodape-coluna h2,
+.rodape-coluna h3 {
+    color: #d99a45;
+    margin-bottom: 18px;
+}
+
+.rodape-logo {
+    font-size: 25px;
+}
+
+.rodape-coluna p {
+    color: #d6c8b9;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.rodape-coluna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rodape-coluna ul li {
+    margin-bottom: 10px;
+}
+
+.rodape-coluna a {
+    color: #d6c8b9;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape-coluna a:hover {
+    color: #e6a34c;
+    padding-left: 5px;
+}
+
+.redes-sociais {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.rodape-final {
+    border-top: 1px solid #5a4030;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    color: #b9a99b;
+    font-size: 14px;
+}
+
+.rodape-final p {
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+    .rodape-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .rodape-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .redes-sociais {
+        align-items: center;
+    }
+}
+

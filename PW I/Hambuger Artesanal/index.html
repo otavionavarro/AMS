@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hambúrgueres Artesanais</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="#inicio">Sabor do Ranch</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#visite">Visite</a></li>
+                <li><a href="#combos">Combos da Casa</a></li>
+                <li><a href="#brindes">Brindes e Brinquedos do Combo Kids</a></li>
+                <li><a href="#porcoes">Porções</a></li>
+                <li><a href="#sobremesas">Sobremesas</a></li>
+                <li><a class="botao" href="#visite">Reservar mesa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hambúrguer artesanal feito para conquistar seu paladar!</h1>
+                <p>Pão macio, carne suculenta e muito sabor, uma combinação perfeita que faz qualquer um salivar, suculência, queijo derretendo e sabor sem igual!</p>
+                <div class="hero-acoes"> <!-- FLEXBOX: botões lado a lado -->
+                    <a class="botao botao-claro" href="#visite">Onde estamos localizados? Venha ver!</a>
+                </div>
+            </div>
+
+            <div class="estrutura-banner" aria-hidden="true">
+                <div class="tile t1">🍔</div>
+                <div class="tile t2">🍟</div>
+                <div class="tile t3">🥓</div>
+                <div class="tile t4">🍖</div>
+                <div class="tile t5">🥤</div>
+            </div>
+        </section>
+
+        <section class="secao" id="sobre">
+            <h2>O verdadeiro sabor do velho rancho, direto da brasa da sua mesa!</h2>
+            <div class="sobre-grid">
+                <article class="destaque">
+                    <h3>Nossos hambugeres vem dos melhores gados da região</h3>
+                    <p>Hambúrguer suculento de 180g, queijo prato, cebola caramelizada no ponto certo e maionese defumada artesanal.</p>
+                </article>
+
+                <article class="destaque">
+                    <h3>Produtor local</h3>
+                    <p>Lanche artesanal, batata frita, costelinha, aneis de cebola, cachorro quente, sorvetes, combos e bebidas</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao secao-escura" id="cardapio">
+            <h2>Cardápio lanches e cachorro quente</h2>
+            <div class="cardapio-grid">
+                <article class="prato">
+                    <div class="prato-foto cor-1">🍔</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Rancho Clássico</h3>
+                            <span class="preco">R$ 25,00</span>
+                        </div>
+                        <p>Pão brioche, carne artesanal, queijo, alface, tomate e molho especial (barbecue).</p>
+                        <img src="/image/rancho classico.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-2">🍔</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Rancho Bacon</h3>
+                            <span class="preco">R$ 27,50</span>
+                        </div>
+                        <p>Carne artesanal, cheddar cremoso, bacon crocante e molho da casa.</p>
+                        <img src="/image/rancho bacon.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-3">🍔</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Duplo Pecado</h3>
+                            <span class="preco">R$ 30,00</span>
+                        </div>
+                        <p>Dois hambúrgueres, dobro de queijo, bacon e molho especial.</p>
+                        <img src="/image/duplo pecado.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-4">🌭</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3> Hot Dog Boiadeiro</h3>
+                            <span class="preco">R$ 25,50</span>
+                        </div>
+                        <p>Salsicha, carne desfiada, queijo derretido, barbecue e cebola crispy.</p>
+                        <img src="/image/hot dog boiadeiro.jpeg" alt="">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao secao-escura" id="combos">
+            <h2>Combos Do Rancho</h2>
+            <div class="cardapio-grid">
+                <article class="prato">
+                    <div class="prato-foto cor-1">🍔🥤</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Combo do Peão (Individual)</h3>
+                            <span class="preco">R$ 40,00</span>
+                        </div>
+
+                        <ul>
+                            <li>1 Burger Artesanal (blend bovino de 160g), queijo cheddar fatiado, bacon crocante, cebola caramelizada e molho barbecue defumado no pão brioche selado.</li>
+                            <li>1 Porção individual de batata rústica temperada (150g).</li>
+                            <li>1 Refrigerante lata (350ml) ou suco.</li>
+                        </ul>
+                        <img src="/image/combo do peao.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-2">🍔🥓🥤</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Combo Rodeio da Galera (Para 3 a 4 pessoas)</h3>
+                            <span class="preco">R$ 120,00</span>
+                        </div>
+
+                        <ul>
+                            <li>4 Burgers Artesanais (blend bovino de 140g a 150g) — sendo 2 clássicos (queijo, alface, tomate e maionese verde) e 2 com cheddar e bacon.</li>
+                            <li>1 Porção mista grande para dividir (400g de batata frita + 8 anéis de cebola).</li>
+                            <li>3 Potinhos de molhos da casa (barbecue, alho e ervas).</li>
+                            <li>1 Refrigerante de 2 litros.</li>
+                        </ul>
+                        <img src="/image/combo rodeio da galera.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-3">🍔🍔🥓🥤</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Combo Curral Cheio (Família / Super Fartura — 4 a 5 pessoas)</h3>
+                            <span class="preco">R$ 150,00</span>
+                        </div>
+
+                        <ul>
+                            <li> 4 Burgers Artesanais grandes (160g) variados + 1 Burger Kids (100g).</li>
+                            <li>1 Porção gigante de batata frita (500g) com cobertura de cheddar cremoso e bacon picado + 1 porção média de mandioca ou polenta frita (250g).</li>
+                            <li>4 Potinhos de molhos à escolha.</li>
+                            <li>1 Refrigerante de 2 litros.</li>
+                        </ul>
+                        <img src="/image/combo curral cheio.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-4">🍔👧👦🥤</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Combo Peãozinho (KIDS)</h3>
+                            <span class="preco">R$ 30,00</span>
+                        </div>
+
+                        <ul>
+                            <li>1 Burger Artesanal Kids (carne de 100g bem passada e queijo prato no pão brioche macio)</li>
+                            <li>1 porção pequena de batata smiles ou palito (100g)</li>
+                            <li>1 suco de caixinha (200ml).</li>
+                            <li>1 brinquedo da escolha do seu filho(a) (Um por criança)</li>
+                        </ul>
+                        <img src="/image/combo do peaozinho.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-5">🍔👧👦🥤</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3> Combo Potrinho</h3>
+                            <span class="preco">R$ 30,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Itens: 6 tirinhas de frango artesanal empanado</li>
+                            <li>1 porção pequena de batata frita (100g) </li>
+                            <li>1 suco de caixinha ou mini refrigerante.</li>
+                            <li>1 brinquedo da escolha do seu filho(a) (Um por criança)</li>
+                        </ul>
+                        <img src="/image/combo potrinho.jpeg" alt="">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao secao-escura" id="brindes">
+            <h2>Brindes e Brinquedos</h2>
+            <div class="prato-foto cor-5">🌟✏️🐮🎩🐂</div>
+            <ul>
+                <li>Mini chapéu de cowboy em EVA ou plástico (encontrado fácil em lojas de artigos para festas e atacado).</li>
+                <li>Estrela de xerife (broche de plástico metalizado).</li>
+                <li>Cartela de adesivos temáticos (cavalos, botas, chapéus, cactos e mascote da hamburgueria).</li>
+                <li>Desenho para colorir + mini caixa de giz de cera (pode ser impresso no próprio papel da bandeja ou em folha avulsa com o tema da fazenda/rodeio).</li>
+                <li>Miniaturas de animais de fazenda (cavalinhos ou bois de plástico).</li>
+            </ul>
+        </section>
+
+        <section class="secao secao-escura" id="porcoes">
+            <h2>Porções</h2>
+            <div class="cardapio-grid">
+                <article class="prato">
+                    <div class="prato-foto cor-6">🍟</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Batata do Tropeiro</h3>
+                            <span class="preco">R$ P = R$5,00 | M = R$8,00 | G = R$10,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Batata frita coberta com cheddar cremoso e bacon crocante.</li>
+                            <li>P 250g | M 400g | G 600g</li>
+                        </ul>
+                        <img src="/image/batata do tropeiro.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-7">🥨</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Laços de cebola</h3>
+                            <span class="preco">R$ P = R$4,00 | M = R$7,00 | G = R$9,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Anéis de cebola empanados, douradinhos e crocantes, acompanhados de molho especial.</li>
+                            <li>P 150g | M 300g | G 450g</li>
+                        </ul>
+                        <img src="/image/lacos de cebola.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-8">🍖</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Pepitas do Galinheiro</h3>
+                            <span class="preco">R$ P = R$3,00 | M = R$6,00 | G = R$8,50</span>
+                        </div>
+
+                        <ul>
+                            <li>Nuggets crocantes, molho da casa</li>
+                            <li>P 130g | M 250g | G 400g</li>
+                        </ul>
+                        <img src="/image/pepitas do galinheiro.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-9">🥩🍖🔥</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Costela do Peão</h3>
+                            <span class="preco">R$ P = 49,00 | M = R$60,00 | G = R$90,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Costela suína preparada lentamente, com tempero especial, douradinha por fora e extremamente suculenta por dentro!.</li>
+                            <li>Acompanha farofa temperada e molho especial da casa.</li>
+                            <li>P 250g | M 500g | G 1kg</li>
+                        </ul>
+                        <img src="/image/costela do peao.jpeg" alt="">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao secao-escura" id="sobremesas">
+            <h2>Combos Do Rancho</h2>
+            <div class="cardapio-grid">
+                <article class="prato">
+                    <div class="prato-foto cor-10">🍨</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>MilkShake do Ranch</h3>
+                            <span class="preco">R$ 39,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Milk-shake cremoso de chocolate, coberto com chantilly, calda de chocolate e finalizado com confeitos. Uma tentação em cada gole!</li>
+                        </ul>
+                        <img src="/image/milkshake do ranch.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-11">🍮</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Pudim</h3>
+                            <span class="preco">R$ 12,50</span>
+                        </div>
+
+                        <ul>
+                            <li>Pudim de leite condensado, macio e delicado, com aquela irresistível calda de caramelo que derrete na boca.</li>
+                        </ul>
+                        <img src="/image/pudim do ranch.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-11">🎂</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>Petit gâteau</h3>
+                            <span class="preco">R$ 22,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Petit gâteau quentinho, com recheio cremoso de chocolate, acompanhado de uma deliciosa bola de sorvete de creme.</li>
+                        </ul>
+                        <img src="/image/petit gateau.jpeg" alt="">
+                    </div>
+                </article>
+
+                <article class="prato">
+                    <div class="prato-foto cor-11"> 🍢🔥🍫</div>
+                    <div class="prato-corpo">
+                        <div class="prato-linha">
+                            <h3>S´mores do Ranch</h3>
+                            <span class="preco">R$ 14,00</span>
+                        </div>
+
+                        <ul>
+                            <li>Marshmallows levemente tostados em bolachas doces, recheados com sorvete e chocolate, uma combinação irresistível de sabores.</li>
+                        </ul>
+                        <img src="/image/smores-sabor-do-ranch.png" alt="">
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    
+<footer class="rodape" id="visite">
+    <div class="rodape-container">
+
+        <div class="rodape-coluna">
+            <h2 class="rodape-logo">🤠 Sabor do Ranch</h2>
+            <p>
+                O verdadeiro sabor do velho rancho!
+                Hambúrgueres artesanais preparados com
+                qualidade, carinho e muito sabor.
+            </p>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Links rápidos</h3>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#combos">Combos da casa</a></li>
+                <li><a href="#porcoes">Porções</a></li>
+                <li><a href="#sobremesas">Sobremesas</a></li>
+            </ul>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Visite-nos</h3>
+            <p>📍 Endereço: Sua rua, número, cidade</p>
+            <p>🕒 Horário: Consulte nossos horários</p>
+            <p>📞 Telefone: (00) 00000-0000</p>
+            <p>📧 E-mail: contato@sabordoranch.com</p>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Redes sociais</h3>
+            <p>Fique por dentro das novidades do nosso rancho!</p>
+            <div class="redes-sociais">
+                <a href="#" target="_blank">Instagram</a>
+                <a href="#" target="_blank">Facebook</a>
+                <a href="#" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="rodape-final">
+        <p>© 2026 Sabor do Ranch - Todos os direitos reservados.</p>
+        <p>Feito com ❤️ e muito sabor!</p>
+    </div>
+</footer>
+
+</body>
+</html>
